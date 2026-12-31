@@ -18,6 +18,9 @@ init :: proc() -> ic744017 {
 	for i in 1 ..< 10 {
 		init_instance.output[i] = false
 	}
-
 	return init_instance
+}
+
+setCLKEN :: proc(inst: ^ic744017, bit: bool) {
+	inst.clocken = bit
 }
